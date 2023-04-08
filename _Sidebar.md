@@ -1,12 +1,12 @@
-# Getting Started
+## Getting Started
 - Why to buy?
 - Installation
 - Commands & Permissions
 - FAQ
 
-# Configuration
+## Configuration
 - Configuring up player ranks
 
-# Other
+## Other
 - How to hook into TAB?
 - How to hook into Chat plugins?
