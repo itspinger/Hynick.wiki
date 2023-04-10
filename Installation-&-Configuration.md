@@ -87,25 +87,25 @@ By default (from the Hypixel model), there are 5 ranks: **default, vip, vip+, mv
 
 ```yml
 default:
-  permission: ''
-  name: '&7DEFAULT'
-  prefix: '&7'
+  permission: ""
+  name: "&7DEFAULT"
+  prefix: "&7 "
 vip:
-  permission: permission.hynick.vip
-  name: '&aVIP'
-  prefix: '&a[VIP]'
+  permission: "permission.hynick.vip"
+  name: "&aVIP"
+  prefix: "&a[VIP] "
 vip+:
-  permission: permission.hynick.vip+
-  name: '&aVIP&6+'
-  prefix: '&a[VIP&6+&a]'
+  permission: "permission.hynick.vip+"
+  name: "&aVIP&6+"
+  prefix: "&a[VIP&6+&a] "
 mvp:
-  permission: permission.dp.rank.mvp
-  name: '&bMVP'
-  prefix: '&b[MVP]'
+  permission: "permission.hynick.mvp"
+  name: "&bMVP"
+  prefix: "&b[MVP] "
 mvp+:
-  permission: permission.dp.rank.mvp+
-  name: '&bMVP&c+'
-  prefix: '&b[MVP&c+&b]'
+  permission: "permission.hynick.mvp+"
+  name: "&bMVP&c+"
+  prefix: "&b[MVP&c+&b] "
 ```
 
 
