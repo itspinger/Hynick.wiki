@@ -6,7 +6,7 @@ However, depending on your current configuration of TAB, your tab name and namet
 This is the reason we have to manually change the configuration, in order to get the result we want!
 
 **To fix this, there are 3 steps you need to follow:**
-1. Install the `Player` PAPI extension on your server by doing: `/papi ecloud download Player`
+1. Install the `Player` PAPI extension on your server by doing: `/papi ecloud download Player` and `/papi reload`
 2. Go into TAB `config.yml` file and enable `unlimited-nametag-mode` (you can `CTRL + F` to find it faster since the config is quite messy)
 3. Go into TAB `groups.yml` file and set `customtabname` and `customtagname` to: `"%player_name%"`
 
