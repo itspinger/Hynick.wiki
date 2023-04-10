@@ -1,12 +1,12 @@
 # Table of Contents
-* Does Hynick depend on any other plugin?
-* Does Hynick support offline mode?
-* Does Hynick work on all Minecraft versions?
-* Is there a free trial version of Hynick?
-* How can I hook into my TAB plugin?
-* How many nicknames can each player have with Hynick?
-* Can players create their own nicknames with Hynick?
-* Can Hynick be used on a multi-server network?
+* [Does Hynick depend on any other plugin?](https://github.com/itspinger/Hynick/wiki/Frequently-Asked-Questions/_edit)
+* [Does Hynick support offline mode?](https://github.com/itspinger/Hynick/wiki/Frequently-Asked-Questions#does-hynick-support-offline-mode)
+* [Does Hynick work on all Minecraft versions?](https://github.com/itspinger/Hynick/wiki/Frequently-Asked-Questions#does-hynick-work-on-all-minecraft-versions)
+* [Is there a free trial version of Hynick?](https://github.com/itspinger/Hynick/wiki/Frequently-Asked-Questions#is-there-a-free-trial-version-of-hynick)
+* [How can I hook into my TAB plugin?](https://github.com/itspinger/Hynick/wiki/Frequently-Asked-Questions#how-can-i-hook-into-my-tab-plugin)
+* [How many nicknames can each player have with Hynick?](https://github.com/itspinger/Hynick/wiki/Frequently-Asked-Questions#how-many-nicknames-can-each-player-have-with-hynick)
+* [Can players create their own nicknames with Hynick?](https://github.com/itspinger/Hynick/wiki/Frequently-Asked-Questions#can-players-create-their-own-nicknames-with-hynick)
+* [Can Hynick be used on a multi-server network?](https://github.com/itspinger/Hynick/wiki/Frequently-Asked-Questions#can-hynick-be-used-on-a-multi-server-network)
 
 ## Does Hynick depend on any other plugin?
 Yes, it is built using the DisguiseAPI, which is the only dependency it has.
@@ -21,7 +21,7 @@ Hynick is designed to be always up to date, ensuring that it remains compatible 
 No, Hynick is a paid plugin and does not offer a free trial version.
 
 ## How can I hook into my TAB plugin?
-You can follow the instruction on this **page**.
+You can follow the instruction on this [page](https://github.com/itspinger/Hynick/wiki/Hooking-into-TAB).
 
 ## How many nicknames can each player have with Hynick?
 Each player can have one custom nickname at a time.
