@@ -1,5 +1,5 @@
 ## Getting Started
-- Why to buy?
+- [Why to buy?](https://github.com/itspinger/Hynick/wiki/Why-to-Buy)
 - Installation
 - Commands & Permissions
 - FAQ
