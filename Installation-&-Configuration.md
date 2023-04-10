@@ -5,10 +5,10 @@
 
 # Configuration
 After **Hynick** has been installed on your system, a folder named Hynick will be generated inside of your "plugins" folder with the following files:
-* `config.yml` - For general settings of the plugins
-* `messages.yml` - Where all messages sent to the user are stored (which you can edit)
-* `pages.json` - Generated JSON file containing the contents of all pages. Click here for more information.
-* `ranks.yml` - For setting up nick ranks
+* [`config.yml`](https://github.com/itspinger/Hynick/wiki/Installation-&-Configuration#configyml) - For general settings of the plugins
+* [`messages.yml`](https://github.com/itspinger/Hynick/wiki/Installation-&-Configuration#messagesyml) - Where all messages sent to the user are stored (which you can edit)
+* [`pages.json`](https://github.com/itspinger/Hynick/wiki/Installation-&-Configuration#pagesjson) - Generated JSON file containing the contents of all pages. Click here for more information.
+* [`ranks.yml`](https://github.com/itspinger/Hynick/wiki/Installation-&-Configuration#ranksyml) - For setting up nick ranks
 
 You can read about each of these files individually down below to find how to edit them correctly.
 When you finish editing these files you can do `/hynick reload` to reload those files without having to restart the server
