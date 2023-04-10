@@ -4,9 +4,6 @@
 - Commands & Permissions
 - FAQ
 
-## Configuration
-- Configuring up player ranks
-
-## Other
-- How to hook into TAB?
+## Setting up
+- [How to hook into TAB?](https://github.com/itspinger/Hynick/wiki/Hooking-into-TAB)
 - How to hook into Chat plugins?
