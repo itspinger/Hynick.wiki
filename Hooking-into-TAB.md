@@ -1,6 +1,9 @@
 # How to hook into TAB?
 Hooking into TAB is pretty simple. Most of the job is already done by Hynick, which is changing the rank automatically. 
-However, depending on your current configuration of TAB your tab name and nametag name might not get updated automatically, because they simply depend on another placeholder (by default it's an Essentials placeholder) which simply doesn't get updated on the player.
+
+However, depending on your current configuration of TAB, your tab name and nametag name might not get updated automatically, because they simply depend on another placeholder (by default it's an Essentials placeholder) which doesn't get updated on the player.
+
+This is the reason we have to manually change the configuration, in order to get the result we want!
 
 **To fix this, there are 3 steps you need to follow:**
 1. Install the `Player` PAPI extension on your server by doing: `/papi ecloud download Player`
