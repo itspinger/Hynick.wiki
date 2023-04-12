@@ -6,7 +6,7 @@ This command opens the book GUI that allows players to set their custom nickname
 ## /nick reset (_permission.hynick.resetnick_)
 This command resets the player's current nickname to their default Minecraft username. This can be useful if a player wants to revert to their original username or change their nickname to something else.
 
-## /hynick reload: (_permission.hynick.reload_)
+## /hynick reload (_permission.hynick.reload_)
 This command reloads the configuration files for Hynick, which can be useful if you've made changes to the plugin settings and want to apply them without restarting the server.
 
 # Good luck
