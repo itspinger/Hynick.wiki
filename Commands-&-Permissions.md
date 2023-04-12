@@ -1,4 +1,3 @@
-# Commands & Permissions
 Here's a quick guide on the commands and permissions you need to use to get started with Hynick:
 
 ## /nick (_permission.hynick.nick_)
