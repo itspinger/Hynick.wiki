@@ -6,4 +6,3 @@
 
 ## Setting up
 - [How to hook into TAB?](https://github.com/itspinger/Hynick/wiki/Hooking-into-TAB)
-- How to hook into Chat plugins?
